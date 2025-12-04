@@ -5,7 +5,6 @@ import express from "express";
 import mongoose from "mongoose";
 import cors from "cors";
 import Hello from "./Hello.js";
-import Lab5 from "./Lab5/index.js";
 import db from "./Kambaz/Database/index.js";
 import UserRoutes from "./Kambaz/Users/routes.js";
 import CourseRoutes from "./Kambaz/Courses/routes.js";
@@ -48,7 +47,6 @@ const sessionOptions = {
 app.use(session(sessionOptions));
 
 // Routes come AFTER session middleware is configured
-Lab5(app);
 Hello(app);
 UserRoutes(app, db);
 CourseRoutes(app, db);
